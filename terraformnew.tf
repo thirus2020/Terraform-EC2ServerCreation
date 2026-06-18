@@ -133,7 +133,7 @@ resource "aws_vpc_security_group_egress_rule" "allow_all_traffic_ipv4" {
 resource "aws_instance" "Linux_WebServer" {
   ami                     = "ami-096a4fdbcf530d8e0"
   instance_type           = "t3.micro"
-  key_name                = "Terraform_Server_Key"
+  key_name                = "Terraform_Server_NewKey"
   subnet_id               = aws_subnet.VPC01-Public-SN.id
   vpc_security_group_ids  = [aws_security_group.VPC01-VM-NSG.id]
   associate_public_ip_address 	=  true
@@ -147,7 +147,7 @@ resource "aws_instance" "Linux_WebServer" {
 resource "aws_instance" "Linux_DB_Server" {
   ami                     = "ami-096a4fdbcf530d8e0"
   instance_type           = "t3.micro"
-  key_name                = "Terraform_Server_Key"
+  key_name                = "Terraform_Server_NewKey"
   subnet_id               = aws_subnet.VPC01-Private-SN.id
   vpc_security_group_ids  = [aws_security_group.VPC01-VM-NSG.id]
 
