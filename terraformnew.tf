@@ -91,7 +91,7 @@ resource "aws_route_table" "VPC01-Private-RT" {
 
   route {
     cidr_block = "0.0.0.0/0"
-    gateway_id = aws_nat_gateway.VPC01-Nat_gateway.id
+    nat_gateway_id = aws_nat_gateway.VPC01-Nat_gateway.id
   }
 
   tags = {
